@@ -1,0 +1,5 @@
+../Drivers/BSP/src/touch.c:23:16:SpiTransfer	32	static
+../Drivers/BSP/src/touch.c:41:13:GetPointRaw	72	static
+../Drivers/BSP/src/touch.c:125:6:TouchIsTouched	16	static
+../Drivers/BSP/src/touch.c:131:6:TouchGetCalibratedPoint	40	static
+../Drivers/BSP/src/touch.c:175:6:TouchCalibrate	64	static

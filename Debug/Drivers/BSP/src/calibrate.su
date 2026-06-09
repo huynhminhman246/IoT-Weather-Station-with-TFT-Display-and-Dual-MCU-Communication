@@ -1,0 +1,2 @@
+../Drivers/BSP/src/calibrate.c:28:5:setCalibrationMatrix	32	static
+../Drivers/BSP/src/calibrate.c:132:5:getDisplayPoint	32	static
